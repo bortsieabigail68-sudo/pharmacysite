@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head><style>
+.cart{background:#f5f5f5;padding:20px;margin:20px}
+.total{font-size:20px;font-weight:bold}
+button{background:#2a5ca9;color:white;padding:10px}
+</style></head>
+<body>
+<div class="cart">
+  <h2>Cart</h2>
+  <div id="items"></div>
+  <p class="total" id="total">Total: ₵0</p>
+  <button onclick="pay()">Pay Now</button>
+</div>
+
+<script>
+let cart=[],total=0
+function addToCart(name,price){
+  cart.push({name,price})
+  total+=price
+  updateCart()
+}
+function updateCart(){
+  document.getElementById('items').innerHTML=
+    cart.map(item=><p>${item.name} - ₵${item.price}</p>).join('')
+  document.getElementById('total').textContent=Total: ₵${total}
+}
+function pay(){
+  alert(Payment of ₵${total} - Choose: Mobile Money | Card | Cash)
+  cart=[],total=0,updateCart()
+}
+<nav>
+        <div class="topnav">
+  <a class="active" href="home.html">Home</a>
+  <a href="products.html">Products</a>
+  <a href="services.html">Services</a>
+  <a href="contact.html">contact</a>
+  <a href="about.html">About</a>
+  <a href="cart.html" class="cart-right" style="top: 0;">Cart</a>
+</div>
+</nav>
+</script>
+<h3>LOW FEDELITY DESIGN</h3>
+<img src="images/design1.jpg.jpg" alt="fedelity design"  style="width: 500px; height: 500px; margin-left: 20px;">
+<img src="images/design2.jpg.jpg" alt="fedelity design"  style="width: 500px; height: 500px; margin-left: 20px;">
+<img src="images/design3.jpg.jpg" alt="fedelity design"  style="width: 500px; height: 500px; margin-left: 20px;">
+<img src="images/design3.jpg.jpg" alt="fedelity design"  style="width: 500px; height: 500px; margin-left: 20px;">
+<img src="images/design4 (1).jpg" alt="fedelity design"  style="width: 500px; height: 500px; margin-left: 20px;">
+<img src="images/design4 (2).jpg" alt="fedelity design"  style="width: 500px; height: 500px; margin-left: 20px;">
+</body>
+</html>

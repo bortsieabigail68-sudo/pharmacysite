@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<body>
+<div class="cart" id="cart" style="display:none">
+<h3>Cart Items (<span id="cart-count">0</span>)</h3>
+<div id="items"></div>
+<button onclick="addToCart('Hand Sanitizer', '₵7,500')">Add Hand Sanitizer</button>
+<button onclick="addToCart('Eye Drops', '₵1,500')">Add Eye Drops</button>
+</div>
+
+<script>
+let cart = []
+let total = 0
+
+function addToCart(name, price) {
+    cart.push({name, price})
+    total += parseInt(price.replace(/[^0-9]/g,''))
+    
+    // Update cart count
+    document.getElementById('cart-count').textContent = cart.length
+    
+    // Show cart
+    document.getElementById('cart').style.display = 'block'
+    
+    // Add item to list
+    document.getElementById('items').innerHTML += <p>${name} - ${price}</p>
+    
+    alert(${name} added to cart!)
+}
+</script>
+</body>
+</html>

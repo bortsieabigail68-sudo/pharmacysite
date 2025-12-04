@@ -1,0 +1,49 @@
+    <!DOCTYPE html>
+<html>
+<head><title>Products | Pharmacy</title><style>
+body{font-family:Arial;margin:0;padding:20px}
+header{background:#2a5ca9;color:white;padding:15px}
+table{width:100%;border-collapse:collapse;margin:20px 0}
+th,td{border:1px solid #ddd;padding:10px;text-align:left}
+button{background:#2a5ca9;color:white;border:none;padding:5px 10px;cursor:pointer}
+.cart{position:fixed;top:20px;right:20px;background:white;padding:10px;border:1px solid #ddd;box-shadow:0 0 10px rgba(0,0,0,0.1)}
+</style>
+<link rel="stylesheet" href="kimora.css">
+</head>
+<body>
+<header>
+<h1>Our Products & Prices</h1>
+<nav>
+        <div class="topnav">
+  <a class="active" href="home.html">Home</a>
+  <a href="products.html">Products</a>
+  <a href="services.html">Services</a>
+  <a href="contact.html">contact</a>
+  <a href="about.html">About</a>
+  <a href="cart.html" class="cart-right" style="top: 0;">Cart</a>
+</div>
+</nav>
+</header>
+
+<table>
+<tr><th>Product</th><th>Category</th><th>Details</th><th>Price</th><th>Action</th></tr>
+<tr><td>Pan Relief</td><td>Medicine</td><td>30 tablets</td><td>₵1,500</td><td><button onclick="addToCart('Pan Relief','₵1,500')">Add to Cart</button></td></tr>
+<tr><td>Cough Syrup</td><td>Medicine</td><td>100ml</td><td>₵2,200</td><td><button onclick="addToCart('Cough Syrup','₵2,200')">Add to Cart</button></td></tr>
+<tr><td>Maintainer</td><td>Wellness</td><td>80 capsules</td><td>₵3,500</td><td><button onclick="addToCart('Maintainer','₵3,500')">Add to Cart</button></td></tr>
+<tr><td>BP Monitor</td><td>Health</td><td>1 unit</td><td>₵8,900</td><td><button onclick="addToCart('BP Monitor','₵8,900')">Add to Cart</button></td></tr>
+<tr><td>Antoibic Ornament</td><td>Medicine</td><td>25g</td><td>₵1,000</td><td><button onclick="addToCart('Antoibic Ornament','₵1,000')">Add to Cart</button></td></tr>
+<tr><td>Vitamin C Supplement</td><td>Wellness</td><td>90 tablets</td><td>₵4,200</td><td><button onclick="addToCart('Vitamin C','₵4,200')">Add to Cart</button></td></tr>
+<tr><td>Digital Thermometer</td><td>Health</td><td>1 unit</td><td>₵3,500</td><td><button onclick="addToCart('Thermometer','₵3,500')">Add to Cart</button></td></tr>
+<tr><td>Allergy Relief</td><td>Medicine</td><td>20 tablets</td><td>₵2,700</td><td><button onclick="addToCart('Allergy Relief','₵2,700')">Add to Cart</button></td></tr>
+<tr><td>Hasold Tablets</td><td>Medicine</td><td>24 tablets</td><td>₵1,200</td><td><button onclick="addToCart('Hasold Tablets','₵1,200')">Add to Cart</button></td></tr>
+<tr><td>D4D Drops</td><td>Wellness</td><td>50mg</td><td>₵1,800</td><td><button onclick="addToCart('D4D Drops','₵1,800')">Add to Cart</button></td></tr>
+<tr><td>Protein Powder</td><td>Medicine</td><td>90 capsules</td><td>₵6,500</td><td><button onclick="addToCart('Protein Powder','₵6,500')">Add to Cart</button></td></tr>
+<tr><td>Fish Oil Capitulae</td><td>Health</td><td>1 wt</td><td>₵5,200</td><td><button onclick="addToCart('Fish Oil','₵5,200')">Add to Cart</button></td></tr>
+<tr><td>First Aid Kit</td><td>Health</td><td>1 unit</td><td>₵5,200</td><td><button onclick="addToCart('First Aid Kit','₵5,200')">Add to Cart</button></td></tr>
+<tr><td>Blood Sugar Kit & Strips</td><td>Health</td><td>20 strips</td><td>₵4,500</td><td><button onclick="addToCart('Blood Sugar Kit','₵4,500')">Add to Cart</button></td></tr>
+<tr><td>Hand Sanitizer</td><td>Wellness</td><td>250ml</td><td>₵7,500</td><td><button onclick="addToCart('Hand Sanitizer','₵7,500')">Add to Cart</button></td></tr>
+<tr><td>Eye Drops (Box)</td><td>Health</td><td>50 pieces</td><td>₵1,500</td><td><button onclick="addToCart('Eye Drops','₵1,500')">Add to Cart</button></td></tr>
+</table>
+
+<a href="test.html">Cart</a>
+</html>
